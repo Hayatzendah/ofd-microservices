@@ -1,0 +1,40 @@
+{
+  "type": "record",
+  "name": "DeliveryStatusUpdated",
+  "namespace": "delivery.events",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "location",
+      "type": [
+        "null",
+        {
+          "type": "record",
+          "name": "Geo",
+          "fields": [
+            {
+              "name": "lat",
+              "type": "double"
+            },
+            {
+              "name": "lng",
+              "type": "double"
+            }
+          ]
+        }
+      ],
+      "default": null
+    },
+    {
+      "name": "updatedAt",
+      "type": "string"
+    }
+  ]
+}

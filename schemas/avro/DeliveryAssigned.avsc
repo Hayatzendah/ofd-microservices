@@ -1,0 +1,19 @@
+{
+  "type": "record",
+  "name": "DeliveryAssigned",
+  "namespace": "delivery.events",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string"
+    },
+    {
+      "name": "courierId",
+      "type": "string"
+    },
+    {
+      "name": "assignedAt",
+      "type": "string"
+    }
+  ]
+}

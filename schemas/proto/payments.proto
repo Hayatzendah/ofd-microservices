@@ -1,0 +1,19 @@
+syntax = "proto3";
+package payments;
+
+service PaymentService {
+  rpc Authorize (AuthorizeRequest) returns (AuthorizeResponse) {}
+}
+
+message AuthorizeRequest {
+  string orderId = 1;
+  double amount = 2;
+  string currency = 3;
+  string cardToken = 4;
+}
+
+message AuthorizeResponse {
+  string paymentId = 1;
+  string status = 2;       // AUTHORIZED, DECLINED
+  string authorizedAt = 3; // ISO-8601
+}

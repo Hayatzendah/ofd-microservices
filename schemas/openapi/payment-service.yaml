@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info: { title: Payment Service, version: 0.1.0 }
+paths:
+  /payments/authorize:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object }
+      responses: { '200': { description: OK } }

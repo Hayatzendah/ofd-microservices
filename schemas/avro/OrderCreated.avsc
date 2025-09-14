@@ -1,0 +1,31 @@
+{
+  "type": "record",
+  "name": "OrderCreated",
+  "namespace": "orders.events",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string"
+    },
+    {
+      "name": "customerId",
+      "type": "string"
+    },
+    {
+      "name": "restaurantId",
+      "type": "string"
+    },
+    {
+      "name": "total",
+      "type": "double"
+    },
+    {
+      "name": "currency",
+      "type": "string"
+    },
+    {
+      "name": "createdAt",
+      "type": "string"
+    }
+  ]
+}

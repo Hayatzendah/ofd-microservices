@@ -1,0 +1,14 @@
+*.class
+*.log
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+.env
